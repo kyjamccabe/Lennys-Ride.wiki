@@ -54,3 +54,4 @@ Until user clicks the ‘Quit’ button or game is over.
 
 ### Wireframe
 
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Wireframe.PNG)
