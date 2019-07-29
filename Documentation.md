@@ -8,4 +8,14 @@ This version is the baseline for my game. I have created and designed the form a
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/Version-1/FrmRide/FrmRide/Documentation/V1_Form.PNG)
 
-This form design is very basic, I haven't added a background image for the panel or form and the layout is still up for change. It differs from the wireframe in that the start and stop buttons are buttons instead of in a menu strip and are located at the bottom left of the page instead of the top right. This change was mostly stylistic, but it could help people who play the game see where the buttons are better. I think the choice of font on the title and labels fits the theme of the game quite well while being easily readable, I found it better than the alternatives that I could see, although I didn't do a very thorough look as it doesn't matter too much. The text could be aligned a small bit better but again, it doesn't matter too much. I am using just the panel to display the game as that allows the areas on the right and the title without intruding on the gameplay that is just contained in the panel.
+This form design is very basic, I haven't added a background image for the panel or form and the layout is still up for change. It differs from the wireframe in that the start and stop buttons are buttons instead of in a menu strip and are located at the bottom left of the page instead of the top right. This change was mostly stylistic, but it could help people who play the game see where the buttons are better. I think the choice of font on the title and labels fits the theme of the game quite well (this theme being caves) while being easily readable, I found it better than the alternatives that I could see, although I didn't do a very thorough look as it doesn't matter too much. The text could be aligned a small bit better but again, it doesn't matter too much. I am using just the panel to display the game as that allows the areas on the right and the title without intruding on the gameplay that is just contained in the panel.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/player.png)
+
+This is the player sprite, it is a simplistic dwarf. I originally took this from a website that gave permission to use the sprite ([https://opengameart.org/content/pixel-art-dwarf-sprites](https://opengameart.org/content/pixel-art-dwarf-sprites)). I then made some small adjustments to fit my game such as making the background transparent and adjusting the size.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/rock1.png)
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/rock2.png)
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/rock3.PNG)
+
+These are the 3 rock types that will come at you from the ground. I made 3 of them to give some variety as just one would feel repetitive.
