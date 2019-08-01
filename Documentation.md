@@ -22,5 +22,18 @@ These are the 3 rock types that will come at you from the ground. I made 3 of th
 
 ## Version 2
 
-In this version I drew the player on the form and made it move using the arrow keys. There are still inputs I haven't made such as jumping and attacking. I haven't made the attack input because I would need to add enemies to test it, which I'm not up to yet, and I haven't made jumping because I need to figure out how to program it.
+In this version I drew the player on the form and made it move using the arrow keys. There are still inputs I haven't made such as jumping and attacking. I haven't made the attack input because I would need to add enemies to test it, which I'm not up to yet, and I haven't made jumping because I need to figure out how to program it. First I made a class by the name of Player and declared variables for position, size and the image.
 
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw3class.PNG)
+
+Then I set these variables to values. x = 10 means the starting position for the player sprite is 10 pixels from the left side of the panel (this may change as I add a ground to the panel), y = 300 means the sprite starts 300 pixels down from the top of the panel. The width and height values are self explanatory, they are the width and height of the sprite. player = Image.FromFile("player.png") sets a player function to the image I want for the player sprite, so I can easily call upon it and playerRec just makes a new rectangle that the sprite is inside and the same place as the sprite itself.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw4class.PNG)
+
+I declared a graphics object as g at the top of the form's code, then I created a Player object called player. So we say that when we create player, our new object, we are creating an instance of the Player class)
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw1.PNG)
+
+I then made a function to be called upon when I want the planet to be drawn.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw5class.PNG)
