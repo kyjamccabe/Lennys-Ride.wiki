@@ -37,3 +37,25 @@ I declared a graphics object as g at the top of the form's code, then I created 
 I then made a function to be called upon when I want the planet to be drawn.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw5class.PNG)
+
+Finally I got the graphics used to paint the sprite and used the drawPlayer method in the pnlGame paint event
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/draw2.PNG)
+
+Those are the steps I used to paint the player sprite on the game panel. I used the graphics method instead of a picture box as I understand it better and there are tutorials for it in student shared. 
+
+Moving the sprite was easier to program. First I created a string variable (move) and two booleans (left and right).
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/variables.PNG)
+
+Then I turned KeyPreview on on my form and created a keydown and keyup event. When the user presses the left/right arrow keys, the assigned bool will change to true, and when it is not pressed, the bools will be false.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/movekeys.PNG)
+
+I then put a timer on the form and set the interval to one as that is what gave me the smoothest movement. I then made a tick event. In this event I made two if functions, both fire when the corresponding bools are true, they the make the string equal left or right, then called upon another function I made called movePlayer. Outside of the if statements is pnlGmae.invalidate to refresh the panel each time the timer ticks so the movement can be displayed.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/timermove.PNG)
+
+This is the movePlayer function. It first moves the players rectangle to the x and y point, it then checks if the string = left or right inside those statements are checks for if the player is moving outside the boundaries of the panel
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/move2.PNG)
