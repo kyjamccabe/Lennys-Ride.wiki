@@ -56,6 +56,8 @@ I then put a timer on the form and set the interval to one as that is what gave 
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/timermove.PNG)
 
-This is the movePlayer function. It first moves the players rectangle to the x and y point, it then checks if the string = left or right inside those statements are checks for if the player is moving outside the boundaries of the panel
+This is the movePlayer function. It first moves the players rectangle to the x and y point, it then checks if the string = left or right. Inside those statements are checks for if the player is moving outside the boundaries of the panel, then moves them back into a set position inside the panel. If they are not moving outside the boundaries then the x value will change by 5 depending on the arrow key pressed.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/move2.PNG)
+
+## Version 3
