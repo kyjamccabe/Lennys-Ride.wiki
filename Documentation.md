@@ -61,3 +61,17 @@ This is the movePlayer function. It first moves the players rectangle to the x a
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V2/move2.PNG)
 
 ## Version 3
+
+This version consisted of doing things that I missed in other version, specifically adding jumping and making an enemy sprite.
+
+First I made a few variables for the jumping, two bools and two ints.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V3/variables.PNG)
+
+The only thing I added here was in the keydown function, I made jump = true when the player presses up on the keyboard. I didn't add a keyup event to make it false like all the other keydowns and I will explain next.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V3/keydown.PNG)
+
+Then I added some code into the timer tick event. Everything after if(jump == true) is what I added. First move = "jump" makes the move string which I added previously to jump, this is for ease of movement and isn't used elsewhere as the move variable is only used in the player class, but this is in the form code because I just found it easier. Before I added move = jump, if the player jumped while standing still, the character would still move in a direction in the air (the direction that they last pressed) this is because nothing changed move to equal something that isn't the direction that the player has pressed
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V3/jump.PNG)
