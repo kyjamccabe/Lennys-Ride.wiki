@@ -79,3 +79,7 @@ Then I added some code into the timer tick event. Everything after if(jump == tr
 Finally I made a now have an enemy sprite, it is a simple looking bat as that is something that flies that also fits the cave theme.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/enemy.png)
+
+## Version 4
+
+In this version I have added a few things, while reverting on a few of my decisions. The enemy sprite that I just had is now useless, as I have decided against enemies in favor of coins, which is now the only way you can increase your score. I used this instead of the planned option of your score increasing everytime you hit an enemy. I  went back on the enemy idea mostly due to time constraints as with the planned option, I would have to program and animate the player hitting the enemy with their axe, but now all I had to do was program a collision, score increase, and movement. I chose the coin because I knew the removal of enemies ould make the game very easy, so I added a risk/reward factor that could potentially kill the player if they are unsuccessful, but rewards them with score. I also added lives in this version but later removed them as I found the game was too easy
