@@ -82,4 +82,21 @@ Finally I made a now have an enemy sprite, it is a simple looking bat as that is
 
 ## Version 4
 
-In this version I have added a few things, while reverting on a few of my decisions. The enemy sprite that I just had is now useless, as I have decided against enemies in favor of coins, which is now the only way you can increase your score. I used this instead of the planned option of your score increasing everytime you hit an enemy. I  went back on the enemy idea mostly due to time constraints as with the planned option, I would have to program and animate the player hitting the enemy with their axe, but now all I had to do was program a collision, score increase, and movement. I chose the coin because I knew the removal of enemies ould make the game very easy, so I added a risk/reward factor that could potentially kill the player if they are unsuccessful, but rewards them with score. I also added lives in this version but later removed them as I found the game was too easy
+In this version I have added a few things, while reverting on a few of my decisions. The enemy sprite that I just had is now useless, as I have decided against enemies in favor of coins, which is now the only way you can increase your score. I used this instead of the planned option of your score increasing every time you hit an enemy. I  went back on the enemy idea mostly due to time constraints as with the planned option, I would have to program and animate the player hitting the enemy with their axe, but now all I had to do was program a collision, score increase, and movement. I chose the coin because I knew the removal of enemies could make the game very easy, so I added a risk/reward factor that could potentially kill the player if they are unsuccessful, but rewards them with score. I also added lives in this version but later removed them as I found the game was too easy. This change is going to be rethought later in the games development when I add things like speeding up as you get more score.
+
+This is the sprite I am using for the coin, just because it is pixelated and looks like a coin.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/coin.png)
+
+I first added the rocks. The class for the rocks is very similar to the players class, with the exception of the moveRock function. In this function I made an if statement checking if the rocks x value is equal or lower than -50, which is just off the left side of the panel. This ensures that the player can't see the rock teleport to the right of the panel. I made the rock teleport to x 500 + a random number between 100 and 600, so they aren't equally spaced every time, that would get quite boring. If the rock is above -50, it just moves from right to left at a value of 5. 
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/rockclass.PNG)
+
+The coin class is a copy paste of the rock class with a different name, I also added an if statement checking if the coin is a bit off the right of the form, it then sets a y value of 200 + a random number from -10 to 10, for more variety. 
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/coinclass.PNG)
+
+
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/tmrrock.PNG)
+
