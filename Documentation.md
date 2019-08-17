@@ -88,7 +88,7 @@ This is the sprite I am using for the coin, just because it is pixelated and loo
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/coin.png)
 
-I first added the rocks. The class for the rocks is very similar to the players class, with the exception of the moveRock function. In this function I made an if statement checking if the rocks x value is equal or lower than -50, which is just off the left side of the panel. This ensures that the player can't see the rock teleport to the right of the panel. I made the rock teleport to x 500 + a random number between 100 and 600, so they aren't equally spaced every time, that would get quite boring. If the rock is above -50, it just moves from right to left at a value of 5. 
+I first added the rocks. The class for the rocks is very similar to the players class, with the exception of the function that moves the rock (moveRock). In this function I made an if statement checking if the rocks x value is equal or lower than -50, which is just off the left side of the panel. This ensures that the player can't see the rock teleport to the right of the panel. I made the rock teleport to x 500 + a random number between 100 and 600, so they aren't equally spaced every time, that would get quite boring. If the rock is above -50, it just moves from right to left at a value of 5. 
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/rockclass.PNG)
 
@@ -96,7 +96,7 @@ The coin class is a copy paste of the rock class with a different name, I also a
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/coinclass.PNG)
 
-
+I added a second timer to my form, it has an interval of one like tmrPlayer, I could potentially make tmrPlayer tmrGame and merge the two timers for cleanliness, but that isn't very high priority. In the tick event for the timer, I first called to moveRock and moveCoin (I put both in the same timer since a tmrCoin would be identical). The functions are outlined above. I next made an if statement checking if the rock and the player collide. If this passes, both the timers stop. This sets up for the creation of a game over event later in development. Next I made an if statement checking if the player intersects with the coin, which it then adds 1 to the score integer, displays the value of score on a label and resets to a relatively random position.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V4/tmrrock.PNG)
 
