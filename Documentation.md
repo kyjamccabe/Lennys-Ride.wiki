@@ -18,7 +18,7 @@ This is the player sprite, it is a simplistic dwarf. I originally took this from
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/rock2.png)
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/FrmRide/FrmRide/images/rock3.PNG)
 
-These are the 3 rock types that will come at you from the ground. I made 3 of them to give some variety as just one would feel repetitive. I still haven't made the sprite for the air enemies as I don't really have a good idea as to what they should be. My next steps are drawing the sprites on the form.
+These are the 3 rock types that will come at you from the ground. I'm using 3 of them to give some variety as just one would feel repetitive. I still haven't made the sprite for the air enemies as I don't really have a good idea as to what they should be. My next steps are drawing the sprites on the form.
 
 ## Version 2
 
