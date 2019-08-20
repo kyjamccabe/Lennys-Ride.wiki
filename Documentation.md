@@ -102,3 +102,24 @@ I added a second timer to my form, it has an interval of one like tmrPlayer, I c
 
 ## Version 5
 
+This was quite a big version. I added different rocks, difficulty progression, and made the forms design a bit better.
+
+The buttons were the easiest part. I simply added click events to the buttons that were on my form for the whole time and made them start and stop the timers depending on what button you click.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/buttons.PNG) 
+
+The second type of rock I have is the tall rock found on the top of the page. The code is pretty much identical to the other rock, with the exception of its dimensions and spawn range. I made the range of values it can spawn different so they don't spawn close to each other every time like it did in my testing. While trying to add this rock, I attempted to make it random if it spawned, with a random number generator, however it didn't work and I'm not sure why, so I just made them spawn in different locations. This has is advantages however, before the random rock would appear in place of the old one, meaning only one rock could appear on screen at a time, now it is random as to whether that happens. I do have to discard the third wide rock sprite that I planned on using at the start however, as that would mean there is too many things to dodge.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/rock2.PNG)
+
+For the difficulty progression, I made a private void called speed. In here, I make the two rocks speed up by 2 every time the player increases their score by 5. I did this in a new function so it doesn't clutter the timer.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/speed.PNG)
+
+This is where speed is called to, along with some code for the second rock.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/rock2timer.PNG)
+
+This is a screenshot taken after I have been hit. The background and floor have been added. They are of the cave and pixel theme. The look of my game is a bit rough, as the y values of the objects haven't been adjusted to fit with the floor.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/formdesign.PNG)
