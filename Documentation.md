@@ -123,3 +123,6 @@ This is where speed is called to, along with some code for the second rock.
 This is a screenshot taken after I have been hit. The background and floor have been added. They are of the cave and pixel theme. The look of my game is a bit rough, as the y values of the objects haven't been adjusted to fit with the floor.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V5/formdesign.PNG)
+
+## Version 6
+
