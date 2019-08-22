@@ -1,0 +1,55 @@
+# Post Development
+
+## Implications
+
+### Legal
+
+Every image I have used follows copyright laws and the terms of use stated on each of their websites. This is important as if I did not honor these laws, it would be considered plagiarism and I would be stealing another persons work.
+
+Player - [https://elthen.itch.io/pixel-art-dwarf-sprites](https://elthen.itch.io/pixel-art-dwarf-sprites) - Free to use in commercial/non-commercial projects.
+
+Coin - Drawn by me.
+
+Rocks - [https://www.stockunlimited.com/vector-illustration/pixel-rocks_2021026.html](https://www.stockunlimited.com/vector-illustration/pixel-rocks_2021026.html) - Available for download for all creative projects.
+
+Floor - Drawn by me.
+
+Background - Drawn by me.
+
+### Usability
+
+Because the game is designed for 7 year olds, it is very important that my game meets the necessary usability implications. I can do this by making every part of the user interface easy to understand with labels, and also with the message box that shows up on game start.
+
+One of the ways I made the game intuitive to play, is by ensuring that the controls make sense to a person who has no previous knowledge of what the buttons do, just in case they don't read the message box at the start. The right button is right, the left button is left, and the up button is jump, all of these inputs make sense as opposed to using something like WASD like other, more complex games do.
+
+My message box outlines every mechanic of the game and exactly what to do on game start, I kept the language of this message box very simple due to the target demographic.
+
+When the user gets to a place where they may not know what to do, I have put visible labels to tell them what to do. These show up in two occasions in my game. One for if the player presses start without entering their name, and another one for when the player gets hit by a rock telling them the restart button.
+
+### Functionality
+
+Due to the timer intervals and speed of movement in my game, along with some good values for jumping, my game is very smooth to play. The panel doesn't flicker and the movement isn't jittery. Jumping works like it should too.
+
+I have debugged every feature of my game throughout it's development. Some notable bugs were: The player falling through the floor after jumping, the player disappearing after getting hit while in the air, and moving to the side while jumping even if nothing was pressed. All of these have of course been fixed, and in my extensive testing, I couldn't find any further bugs.
+
+### Social
+
+It is important to not create a game that could be insensitive or discriminatory to any groups of people.
+
+Because the game is targeted at 7 years olds, I wanted to avoid typically negative ideas such as violence and swearing. If I had followed through with my plan of creating enemies that you could hit, that could be considered a social implication as it would show violence, however I didn't. The only living thing in this game is a dwarf, which could be seen a derogatory to short people in some way, but it would take some serious mental gymnastics to think of a cartoon depiction of a dwarf as offensive.
+
+### Accessibility
+
+My game is pretty simple, so it wouldn't be too hard for many people to play, no matter what they are dealing with. What should be considered most due to this is visual impairment/colourblindness. This is probably the impairment I have the most control over when it comes to making my game more accessible.
+
+I have passed my form through a website that shows things through a colourblind person's eyes to see if it can be seen alright.
+
+### End User
+
+The fundamental goal behind this project was to create a simple game that a 7 year old could enjoy.
+
+I believe that I have successfully achieved this goal due to the factors outlined above, that make the game friendly, accessible, and fun for a 7 year old.
+
+## Validation
+
+My plan didn't hold up too well throughout the development of my game. My original plan had a few things that are now absent or have been replaced in the final version. These include enemies (replaced with coins), shooting, and lives (now one life). Apart from those things, everything checks out, I planned to have rocks, score, increased difficulty as the score increases, animation, and things to avoid coming from left to right.
