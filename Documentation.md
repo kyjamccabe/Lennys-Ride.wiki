@@ -128,7 +128,7 @@ This is a screenshot taken after I have been hit. The background and floor have 
 
 In this version I added a reset button, programmed the name textbox, added high scores, and slightly changed the design of my form.
 
-When the player dies, they can now reset the game without closing and reopening the form by pressing R. First I made a reset bool that turns true when r is pressed and false when it is not, the keydown is for if the player presses r when entering their name, I dont want reset to be true throughout the whole game.
+When the player dies, they can now reset the game without closing and reopening the form by pressing R. First I made a reset bool that turns true when r is pressed and false when it is not, the keydown is for if the player presses r when entering their name, I don't want reset to be true throughout the whole game.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/resetbutton.PNG)
 
@@ -136,7 +136,7 @@ I made a new timer that activates in the cases that the other timers deactivate.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/tmrReset.PNG)
 
-This function just reverts everything to their original position.
+This function just reverts everything to their original position. I did this instead of automatically closing and reopening the form through a button press with Application.Restart() as this method is much faster and it doesn't show the message box every time someone restarts. It also allows me to create a high score mechanic, as if I used the other method, there would be no way yo save the score. 
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/resetvoid.PNG)
 
