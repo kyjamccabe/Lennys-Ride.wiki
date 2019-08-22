@@ -55,3 +55,7 @@ I believe that I have successfully achieved this goal due to the factors outline
 ## Validation
 
 My plan didn't hold up too well throughout the development of my game. My original plan had a few things that are now absent or have been replaced in the final version. These include enemies (replaced with coins), shooting, and lives (now one life). Apart from those things, everything checks out, I planned to have rocks, score, increased difficulty as the score increases, animation, and things to avoid coming from left to right.
+
+## Usability testing
+
+[https://drive.google.com/open?id=1m73Hm_Ar4Foc5QydI9481Gr3jfbOtU3u](https://drive.google.com/open?id=1m73Hm_Ar4Foc5QydI9481Gr3jfbOtU3u)
