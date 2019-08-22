@@ -140,4 +140,25 @@ This function just reverts everything to their original position. I did this ins
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/resetvoid.PNG)
 
-I have now programmed the text box that has been on my form since I started. 
+I have now programmed the text box that has been on my form since I started, starting by giving it a max length of 12. I have two events for my text box, one for key press and one for text changed. I would like for them to be in one text changed event, but they have different commands (notice KeyPressEventArgs vs EventArgs). The KeyPress event simply stops any non letter characters from being entered into the text box. It does not show any error message as the reward to effort ratio isn't very good, it could mean I have an issue with clarity in why the players numbers or special characters aren't shown, but I think it's pretty clear that you can just use letters. The text changed event makes a bool called text true, and clears the error message that appears if the user presses start without entering a name.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/keycheck.PNG)
+
+This is what the error message looks like, I may change the colour to make it more visible.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/formerror.PNG)
+
+This is the code for the start button. It checks if the text bool is true (which happens when text is in the textbox) and starts the timers, it also make the text box read only as when the player pressed r to reset, it would enter in the text box. If text is false, the error label's text is changed from nothing to "Please enter text", so the user is prompted as to why the game is not starting.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/startbuttontextcheck.PNG)
+
+I added the high score system as I felt like the player entering their name was pretty useless and an unnecessary process, so I gave it reason. This mechanic is entirely programmed in the cases for when the player is hit with the rock. First it checks if score is greater than my new int variable highscore, then it changes a labels text from nothing to the name the player entered, then the high score.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/rocks.PNG) 
+
+This is what the form looks like with the reset label and the high score showing. I have also replaced the start and stop buttons with a menu strip. This is because I had a problem with the arrow keys moving focus between buttons instead of the player, so I just removed the buttons.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/resethighscore.PNG)
+
+## Version 7
+
