@@ -1,5 +1,7 @@
 # Post Development
 
+Here is everything that relates to the game after I have made the final version.
+
 ## Implications
 
 ### Legal
