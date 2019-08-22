@@ -136,7 +136,7 @@ I made a new timer that activates in the cases that the other timers deactivate.
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/tmrReset.PNG)
 
-This function just reverts everything to their original position. I did this instead of automatically closing and reopening the form through a button press with Application.Restart() as this method is much faster and it doesn't show the message box every time someone restarts. It also allows me to create a high score mechanic, as if I used the other method, there would be no way to save the score. 
+This function just reverts everything to their original position. I did this instead of automatically closing and reopening the form through a button press with Application.Restart() as this method is much faster and it doesn't show the message box every time someone restarts, which is quite necessary as my game only gives the player one life at a time, making the games easy to lose. It also allows me to create a high score mechanic, as if I used the other method, there would be no way to save the score. 
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V6/resetvoid.PNG)
 
