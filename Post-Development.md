@@ -92,3 +92,6 @@ I am only using one life instead of a few as it makes the game a bit faster as y
 I am not using enemies as they would be too difficult to code, as I would have to add attacking lest the player get trapped between a rock and an enemy, which isn't something I want to program or animate, it also has implications of violence. I am using coins instead as they add a risk/reward factor and are much easier to program.
 
 I am using arrow key movement as they are more intuitive than something like WASD, and mouse movement would fit my game due to the jumping physics.
+
+***
+As far as I know, the game is now complete and bug-free. I'm sure there are some bugs still, but my testing couldn't find them.
