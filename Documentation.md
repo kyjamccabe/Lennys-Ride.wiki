@@ -184,4 +184,4 @@ I then made an if else statement in the reset function. I found that the timer d
 
 ![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/bugfixbool.PNG)
 
-This will be the last documented version as any changes made after this will be minor and too tedious to document.
+This will be the last documented version as any changes made after this will be minor and too tedious to document. I may change the look of some things and comment on my code.
