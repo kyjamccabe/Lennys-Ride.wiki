@@ -162,3 +162,26 @@ This is what the form looks like with the reset label and the high score showing
 
 ## Version 7
 
+This will most likely be the final version of my game. I just fixed a few bugs and added animation. I would like to have had the picture box on the bottom be scrolling to make for a running effect, but I didn't know how.
+
+Creating the animation was a pretty long process. I got all the frames done, then I started on the code. I first made an array in the player class called images to change between the images. With an int count to denote what image the array is on.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/imagearray.PNG)
+
+I then made two functions in the player class anim1 (which is called to the form constructor) and anim2 (which is called to when tmrAnim ticks). Anim1 sets images to whatever is the next one, since the images are named walk1.png, walk2.png and so on, each number inbetween walk and .png calls to an image. Anim2 sets the player image to whatever images is, which is one more each time tmrAnim ticks due to count++, then resets count to one so the animation loops.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/animation1.PNG)
+
+I fixed a few problems I had with my game too. First I disabled the start button when the player gets hit, this is because the player could previously press start after they got hit to make for a weird interaction where the timers would start and stop until the player isn't touching the rock.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/startbuttondisabled.PNG)
+
+The next bug was weird. When the player got hit while in the air, they would reset then fall through the floor. To fix this I made a new bool which I simply called bugfix. This switches on while the player is in the air and off while the player is on the ground.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/bugfix.PNG)
+
+I then made an if else statement in the reset function. I found that the timer didn't have enough time to tick when the player reset, thus making them fall through the floor as jump is true, meaning gravity is acting on the player. when bugfix = true (which is when the player is jumping) and the game resets, the player is put at y 200, so the timer can keep up and the player can land on the ground.
+
+![](https://github.com/kyjamccabe/Lennys-Ride/blob/master/Documentation/V7/bugfixbool.PNG)
+
+This will be the last documented version as any changes made after this will be minor and too tedious to document.
