@@ -58,4 +58,21 @@ My plan didn't hold up too well throughout the development of my game. My origin
 
 ## Usability testing
 
+I will talk through this video as I need to show what I am doing on the keyboard.
+
 [https://drive.google.com/open?id=1m73Hm_Ar4Foc5QydI9481Gr3jfbOtU3u](https://drive.google.com/open?id=1m73Hm_Ar4Foc5QydI9481Gr3jfbOtU3u)
+
+I noticed I have missed some things in that test, I wasn't hit by rock2 and I didn't hit both sides of the form, I also didn't hold jump to check what would happen. I will not be talking in this video
+
+[https://drive.google.com/open?id=108LE9uXfD8tDizs0Bd70goY_yThMyx_K](https://drive.google.com/open?id=108LE9uXfD8tDizs0Bd70goY_yThMyx_K)
+
+When I held jump, I only jumped once, when I rapidly tapped it, I just did bunny hops. The sides of the panel work as intended and so does rock2. Rock2 looks a little different in this test because I wanted it all to be visible.
+
+## User feedback
+
+Here I will get someone to test my game and give some feedback on it. I don't know any 7 year olds, so I just settled for Daniel. Here is the feedback he has written
+
+_Pros: Cool high score, I like how it recognizes my name, cool animation_
+_Cons: Spelling mistake at start, ground doesn't move accordingly, Text box cursor doesn't lock during gameplay, ugly developer_
+
+I have since fixed the spelling mistake, I am not sure how to lock the text box, it is however a pretty small issue, and I have since got a haircut.
