@@ -68,6 +68,8 @@ I noticed I have missed some things in that test, I wasn't hit by rock2 and I di
 
 When I held jump, I only jumped once, when I rapidly tapped it, I just did bunny hops. The sides of the panel work as intended and so does rock2. Rock2 looks a little different in this test because I wanted it all to be visible.
 
+In both of these videos, I forgot to test the max characters of the text box, so I will make a video dedicated to just that.
+
 ## User feedback
 
 Here I will get someone to test my game and give some feedback on it. I don't know any 7 year olds, so I just settled for Daniel. Here is the feedback he has written
@@ -76,3 +78,13 @@ _Pros: Cool high score, I like how it recognizes my name, cool animation_
 _Cons: Spelling mistake at start, ground doesn't move accordingly, Text box cursor doesn't lock during gameplay, ugly developer_
 
 I have since fixed the spelling mistake, I am not sure how to lock the text box, it is however a pretty small issue, and I have since got a haircut.
+
+### Explaining some of my decisions during game development
+
+My game isn't true to it's planning, so here I will outline some of the decisions I made and why.
+
+I am only using one life instead of a few as it makes the game a bit faster as you are not in one game for too long, my quick restarting compliments this.
+
+I am not using enemies as they would be too difficult to code, as I would have to add attacking lest the player get trapped between a rock and an enemy, which isn't something I want to program or animate, it also has implications of violence. I am using coins instead as they add a risk/reward factor and are much easier to program.
+
+I am using arrow key movement as they are more intuitive than something like WASD, and mouse movement would fit my game due to the jumping physics.
