@@ -70,6 +70,10 @@ When I held jump, I only jumped once, when I rapidly tapped it, I just did bunny
 
 In both of these videos, I forgot to test the max characters of the text box, so I will make a video dedicated to just that.
 
+[https://drive.google.com/file/d/1MBwJ_2VZtcAO3j7PBXwWEqL7Qmdpy4qg/view](https://drive.google.com/file/d/1MBwJ_2VZtcAO3j7PBXwWEqL7Qmdpy4qg/view)
+
+I am holding letters here and it stops at 12 characters.
+
 ## User feedback
 
 Here I will get someone to test my game and give some feedback on it. I don't know any 7 year olds, so I just settled for Daniel. Here is the feedback he has written
