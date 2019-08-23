@@ -44,7 +44,7 @@ Because the game is targeted at 7 years olds, I wanted to avoid typically negati
 
 My game is pretty simple, so it wouldn't be too hard for many people to play, no matter what they are dealing with. What should be considered most due to this is visual impairment/colourblindness. This is probably the impairment I have the most control over when it comes to making my game more accessible.
 
-I have passed my form through a website that shows things through a colourblind person's eyes to see if it can be seen alright.
+I have passed my form through a website that shows things through a colourblind person's eyes to see if it can be seen alright. all the results can be seen [here.](https://github.com/kyjamccabe/Lennys-Ride/tree/master/Colourblind%20checking)
 
 ### End User
 
