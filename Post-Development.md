@@ -83,7 +83,7 @@ _Cons: Spelling mistake at start, ground doesn't move accordingly, Text box curs
 
 I have since fixed the spelling mistake, I am not sure how to lock the text box, it is however a pretty small issue, and I have since got a haircut.
 
-### Explaining some of my decisions during game development
+## Explaining some of my decisions during game development
 
 My game isn't true to it's planning, so here I will outline some of the decisions I made and why.
 
